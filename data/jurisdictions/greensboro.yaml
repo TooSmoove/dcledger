@@ -10,4 +10,7 @@ bodies:
   - City Council
 # Nov 17, 2026: a person checked the City Council calendar on eSCRIBE; the Nov 17 meeting agenda had no data-center
 # items. Timestamp: when the check was reported (6:35 p.m. Eastern), not before it finished.
+# TODO(human), Dec 2026 catch-up (docs/updates/2026-12-06-data-update.md, section 1): after you check the City
+# Council calendar on eSCRIBE for the next 30 days (Dec 15 is the known one), set last_manual_check_utc to the time you
+# finished, in UTC. Only a person who looked can set it, never ahead of time; it clears the stale flag for 7 days.
 last_manual_check_utc: 2026-11-17T23:35:00Z   
