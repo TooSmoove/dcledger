@@ -1,0 +1,20 @@
+# Review issue #173. Agenda item 26-0702 (type: Contract), matched by the data_center rule.
+# TODO(human): this is the publish-or-not decision (SPEC AC8). Read the archived agenda (b6103844…): a contract that
+#   only mentions data centers in passing (for example, a consultant for the text amendments, or an unrelated
+#   contract whose description uses the words) may not be a data-center decision a reader expects on /radar. If it is,
+#   write the neutral title in your own words. If not, drop this file and its document and close #173 unpublished.
+#   The meeting is Mon, Dec 7, 2026 at 6 p.m. Eastern, so decide before then for it to show on /radar in time.
+id: chatham-board-of-commissioners-2026-12-07
+jurisdiction_id: chatham
+platform: legistar
+platform_meeting_id: "1494"
+body: "Board of Commissioners"
+title: "" # TODO(human): REQUIRED, a neutral title in your own words
+case_number: "26-0702"
+starts_at: 2026-12-07T18:00:00-05:00
+status: scheduled
+sequence: 0
+label: confirmed_official
+document_ids:
+  - b6103844d83c40e6027d05322f954a449f3c93f572c7f2e9ed6992ad934378b9
+first_seen_utc: 2026-12-05T01:49:26Z

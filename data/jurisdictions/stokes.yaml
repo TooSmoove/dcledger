@@ -11,4 +11,7 @@ platform: manual
 coverage_tier: watched
 bodies:
   - Board of Commissioners
+# TODO(human), Dec 2026 catch-up (docs/updates/2026-12-06-data-update.md, section 2): after you check Granicus in a
+# browser for the next 30 days (the Dec 7 organizational meeting and the December regular meetings), set
+# last_manual_check_utc to the time you finished, in UTC. Never ahead of time; it clears the stale flag for 7 days.
 last_manual_check_utc: 2026-11-15T13:14:00Z

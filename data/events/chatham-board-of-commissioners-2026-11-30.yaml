@@ -1,0 +1,22 @@
+# Review issue #169. Agenda item 26-0697, matched by the data_center rule. The Oct 29 votes (26-0655) set a
+# legislative public hearing on the data center zoning text amendments for Nov 30, 2026
+# (chatham-board-of-commissioners-2026-10-29).
+# TODO(human): read the archived agenda (80b5caad…) and confirm 26-0697 is that hearing. If it is, write the neutral
+#   title below in your own words (never the agenda's wording). A suggestion, to check against the agenda: "Public
+#   hearing on data center zoning text amendments". If it isn't about a data center, drop this file and its document
+#   and close #169 unpublished (SPEC AC8). The meeting has already happened: record any vote in actions/ once the
+#   minutes or Legistar's action details show it, not from this agenda.
+id: chatham-board-of-commissioners-2026-11-30
+jurisdiction_id: chatham
+platform: legistar
+platform_meeting_id: "1488"
+body: "Board of Commissioners"
+title: "" # TODO(human): REQUIRED, a neutral title in your own words
+case_number: "26-0697"
+starts_at: 2026-11-30T18:00:00-05:00
+status: scheduled
+sequence: 0
+label: confirmed_official
+document_ids:
+  - 80b5caadbce1e796e1a2878cfb2fac1df5cc2c2a24d9db930a9940bef68328bb
+first_seen_utc: 2026-11-27T02:12:53Z
