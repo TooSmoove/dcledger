@@ -103,7 +103,7 @@ jobs:
             | tee "$RUNNER_TEMP/export.txt"
 
       # No npm cache: nothing restored from another run reaches the deployed files.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: build/.nvmrc
       - name: Build the site
@@ -181,7 +181,7 @@ jobs:
         env:
           SECRETS_PRESENT: ${{ secrets.R2_PRIVATE_ACCESS_KEY_ID != '' || secrets.R2_PRIVATE_SECRET_ACCESS_KEY != '' }}
         run: bash tools/refuse_r2_credentials.sh
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
       - name: Install wrangler from its lockfile (no install scripts, no secrets)
